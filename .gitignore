@@ -1,0 +1,41 @@
+# --- Site backups and database dumps -------------------------------------
+# Backups made while developing or testing this plugin hold a full copy of a
+# site, including its database (user emails, password hashes, API keys stored
+# in options). Never commit them.
+*.zip
+*.sql
+*.sql.gz
+*.wpress
+/Siternet Backup/
+/siternet-website-migration-backups/
+
+# --- Secrets and local configuration --------------------------------------
+.env
+.env.*
+!.env.example
+wp-config.php
+auth.json
+
+# --- Dependencies and tool caches -----------------------------------------
+/vendor/
+/node_modules/
+.phpcs-cache
+.phpunit.result.cache
+__pycache__/
+*.pyc
+
+# --- Build output ---------------------------------------------------------
+/build/
+/dist/
+
+# --- Logs -----------------------------------------------------------------
+*.log
+
+# --- OS and editor files --------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~

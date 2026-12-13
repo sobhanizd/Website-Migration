@@ -1,0 +1,512 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Siternet
+# This file is distributed under the same license as the Siternet Website Migration package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Siternet Website Migration 1.0.5\n"
+"Report-Msgid-Bugs-To: support@siternet.com\n"
+"POT-Creation-Date: 2026-08-31 13:29+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Siternet Website Migration"
+msgstr ""
+
+msgid "Website Backup"
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Export"
+msgstr ""
+
+msgid "Backups"
+msgstr ""
+
+msgid "Document"
+msgstr ""
+
+msgid "Connection dropped, retrying…"
+msgstr ""
+
+msgid "Uploading…"
+msgstr ""
+
+msgid "Creating backup…"
+msgstr ""
+
+msgid "Importing…"
+msgstr ""
+
+msgid "Restoring backup…"
+msgstr ""
+
+msgid "Backup saved on this host. Opening history…"
+msgstr ""
+
+msgid "Import complete."
+msgstr ""
+
+msgid "Restore complete."
+msgstr ""
+
+msgid ""
+"Your admin session was kept active. You can keep working in the dashboard."
+msgstr ""
+
+msgid "Please choose a .zip backup from this plugin."
+msgstr ""
+
+msgid "This replaces the files and database on this website. Continue?"
+msgstr ""
+
+msgid "Restore this backup? The current website will be replaced."
+msgstr ""
+
+msgid "Delete this backup from the host?"
+msgstr ""
+
+msgid "Delete backup"
+msgstr ""
+
+msgid "Restore backup"
+msgstr ""
+
+msgid "Import backup"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Continue"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Restore"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "View site"
+msgstr ""
+
+msgid "Something went wrong"
+msgstr ""
+
+msgid "Permission denied."
+msgstr ""
+
+msgid "Siternet"
+msgstr ""
+
+msgid ""
+"Move full WordPress websites between hosts with export, drag-and-drop "
+"import, and one-click backup restore."
+msgstr ""
+
+msgid "Unlimited"
+msgstr ""
+
+msgid "Backups on this host"
+msgstr ""
+
+msgid "Ready"
+msgstr ""
+
+msgid "Missing Zip"
+msgstr ""
+
+msgid "Archive engine"
+msgstr ""
+
+msgid "Writable"
+msgstr ""
+
+msgid "Blocked"
+msgstr ""
+
+msgid "WordPress content storage"
+msgstr ""
+
+msgid "The PHP zip extension (ZipArchive) is required."
+msgstr ""
+
+msgid "wp-content is not writable, so import cannot copy files."
+msgstr ""
+
+msgid "Multisite is not supported."
+msgstr ""
+
+msgid "Drag and drop import"
+msgstr ""
+
+msgid ""
+"Drop a .zip backup here, the same way you upload a theme or plugin. There is "
+"no upload size limit. Links, buttons, and images are rewritten to this "
+"domain."
+msgstr ""
+
+msgid "Drop a .zip file here"
+msgstr ""
+
+msgid "or click to choose a file"
+msgstr ""
+
+msgid "Create a fresh backup"
+msgstr ""
+
+msgid ""
+"Save this website (files + database) as a .zip file on the host. Restore it "
+"on another domain and URLs will update automatically."
+msgstr ""
+
+msgid "Options"
+msgstr ""
+
+msgid "Skip spam comments"
+msgstr ""
+
+msgid "Skip post revisions"
+msgstr ""
+
+msgid "Host-side restore history"
+msgstr ""
+
+msgid ""
+"Backups are stored as .zip files on this host. Restore replaces the current "
+"site. You can also download or delete a file."
+msgstr ""
+
+msgid ""
+"If the browser blocks a download, copy the file from wp-content/Siternet "
+"Backup/backups/ via FTP or file manager."
+msgstr ""
+
+msgid "No backups yet. Use Export, or Import a .zip file."
+msgstr ""
+
+msgid "Date & time"
+msgstr ""
+
+msgid "File"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Created by"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Plugin guide"
+msgstr ""
+
+msgid ""
+"This plugin is made to back up, import, and restore full WordPress websites "
+"with a simple admin workflow."
+msgstr ""
+
+msgid "How to use"
+msgstr ""
+
+msgid "Open the Export tab to create a full backup of the current website."
+msgstr ""
+
+msgid "Open the Import tab to upload a backup .zip file from your computer."
+msgstr ""
+
+msgid ""
+"Open the Backups tab to restore, download, or delete backups stored on this "
+"host."
+msgstr ""
+
+msgid ""
+"After import or restore is complete, use the View site button if you want to "
+"open the website immediately."
+msgstr ""
+
+msgid "Important notes"
+msgstr ""
+
+msgid ""
+"Restore and import will replace the current files and database of this "
+"website."
+msgstr ""
+
+msgid "The PHP ZipArchive extension must be available on the server."
+msgstr ""
+
+msgid ""
+"If plugin upload is blocked by hosting limits, install the plugin through "
+"FTP or file manager."
+msgstr ""
+
+msgid ""
+"After restore, stay on this page until it finishes — your login is kept "
+"active during import."
+msgstr ""
+
+msgid "Developer"
+msgstr ""
+
+msgid "Developer and publisher of this website backup and migration plugin."
+msgstr ""
+
+msgid "www.siternet.com"
+msgstr ""
+
+msgid "The PHP ZipArchive extension is required."
+msgstr ""
+
+#, php-format
+msgid "Could not create archive (code %s)."
+msgstr ""
+
+msgid "Backup file not found."
+msgstr ""
+
+msgid ""
+"Could not open backup. Use a file created by Siternet Website Migration."
+msgstr ""
+
+msgid "Backup contains an unsafe file path."
+msgstr ""
+
+msgid "Could not write the database export."
+msgstr ""
+
+msgid "Database exported. Scanning files…"
+msgstr ""
+
+#, php-format
+msgid "Exporting database (%1$d/%2$d): %3$s"
+msgstr ""
+
+msgid "Database export not found in the backup."
+msgstr ""
+
+msgid "Database export is empty."
+msgstr ""
+
+msgid "Could not read the database export."
+msgstr ""
+
+msgid "Could not resume the database export."
+msgstr ""
+
+msgid "Database imported. Updating URLs…"
+msgstr ""
+
+#, php-format
+msgid "Restoring database… %d%%"
+msgstr ""
+
+msgid "Multisite is not supported in this version."
+msgstr ""
+
+msgid "PHP ZipArchive is required. Ask your host to enable the zip extension."
+msgstr ""
+
+msgid "Preparing database export…"
+msgstr ""
+
+msgid "Export job not found."
+msgstr ""
+
+msgid "Previous step still running, waiting…"
+msgstr ""
+
+msgid "Unknown export step."
+msgstr ""
+
+msgid "You do not have permission to download backups."
+msgstr ""
+
+msgid "Backup not found."
+msgstr ""
+
+msgid "Could not write the file list."
+msgstr ""
+
+#, php-format
+msgid "Found %s files. Building archive…"
+msgstr ""
+
+msgid "Could not create the backup folder. Check disk space and permissions."
+msgstr ""
+
+#, php-format
+msgid "Could not write archive (code %s)."
+msgstr ""
+
+msgid "Could not read the file list."
+msgstr ""
+
+msgid ""
+"Could not finalize the archive. The server may have run out of disk space or "
+"hit a timeout."
+msgstr ""
+
+msgid "Finalizing backup…"
+msgstr ""
+
+msgid ""
+"Archive was not created. Try again — large sites may need a higher gateway "
+"timeout on the host."
+msgstr ""
+
+#, php-format
+msgid "Archiving files (%1$s / %2$s)…"
+msgstr ""
+
+msgid "Resuming archive after interruption…"
+msgstr ""
+
+msgid "Backup ready."
+msgstr ""
+
+msgid "Invalid upload request."
+msgstr ""
+
+msgid "Please upload a .zip backup created by this plugin."
+msgstr ""
+
+msgid "Could not create a writable upload folder. Check folder permissions."
+msgstr ""
+
+msgid "Could not assemble the uploaded backup."
+msgstr ""
+
+msgid "Upload is incomplete. Please try again."
+msgstr ""
+
+msgid ""
+"Chunk was larger than this server’s post_max_size. The plugin will retry "
+"with a smaller chunk."
+msgstr ""
+
+msgid "Chunk was not received. Try a smaller chunk or check server limits."
+msgstr ""
+
+msgid ""
+"Chunk was larger than this server’s upload limit. The plugin will retry with "
+"a smaller chunk."
+msgstr ""
+
+msgid "Chunk upload was interrupted. Retrying…"
+msgstr ""
+
+msgid "PHP has no temporary upload folder. Ask the host to fix upload_tmp_dir."
+msgstr ""
+
+msgid "PHP could not write the uploaded chunk to disk."
+msgstr ""
+
+msgid "A PHP extension blocked the uploaded chunk."
+msgstr ""
+
+msgid "Uploaded backup not found."
+msgstr ""
+
+msgid "Backup not found on this host."
+msgstr ""
+
+msgid ""
+"This file is not a Siternet Website Migration backup. Please export a "
+"new .zip with this plugin."
+msgstr ""
+
+msgid "This backup is from a multisite install, which is not supported."
+msgstr ""
+
+msgid "Backup received. Extracting files…"
+msgstr ""
+
+msgid "Import job not found or expired. Please upload again."
+msgstr ""
+
+msgid "Unknown import step."
+msgstr ""
+
+msgid "database.sql is missing from the backup."
+msgstr ""
+
+msgid "Could not secure the database export for restore."
+msgstr ""
+
+msgid "Copying files into WordPress…"
+msgstr ""
+
+#, php-format
+msgid "Extracting (%1$s / %2$s)…"
+msgstr ""
+
+msgid "Importing database…"
+msgstr ""
+
+#, php-format
+msgid "Copying files (%1$s / %2$s)…"
+msgstr ""
+
+msgid "Migration complete."
+msgstr ""
+
+msgid ""
+"This site cannot save migration files. Make the uploads folder writable and "
+"try again."
+msgstr ""
+
+msgid ""
+"Could not write the migration job file. Check folder permissions and free "
+"disk space."
+msgstr ""
+
+msgid ""
+"The migration job was written but could not be read back. Check folder "
+"permissions."
+msgstr ""
+
+msgid "Cleaning up…"
+msgstr ""
+
+msgid "Migration finished!"
+msgstr ""
+
+msgid "Restore finished!"
+msgstr ""
+
+msgid "Your site was restored successfully. Click Open dashboard to continue, or refresh this page if the admin area looks outdated."
+msgstr ""
+
+msgid "Tip: Open Permalinks and click Save Changes — this often fixes broken links or 404s after a migration."
+msgstr ""
+
+msgid "Open dashboard"
+msgstr ""
+
+msgid "Open Permalinks"
+msgstr ""
+
+msgid "Refresh this page"
+msgstr ""
+
+#, php-format
+msgid "Updating URLs to the new domain (%1$d/%2$d)…"
+msgstr ""

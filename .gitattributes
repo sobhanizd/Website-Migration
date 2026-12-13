@@ -1,0 +1,19 @@
+# Normalize line endings in the repository.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.mo  binary
+
+# Keep repository-only files out of `git archive` release zips.
+# The installable plugin needs only the PHP, assets, languages and readme.txt.
+/.github             export-ignore
+/.gitattributes      export-ignore
+/.gitignore          export-ignore
+/README.md           export-ignore
+/CONTRIBUTING.md     export-ignore
+/SECURITY.md         export-ignore
+/composer.json       export-ignore
+/composer.lock       export-ignore
+/phpcs.xml.dist      export-ignore
+/docs                export-ignore

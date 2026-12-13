@@ -1,0 +1,157 @@
+.esm-wrap.esm-wrap--rtl,
+.esm-wrap.esm-wrap--rtl .esm-modal__dialog {
+	direction: rtl;
+	text-align: right;
+}
+
+.esm-wrap.esm-wrap--rtl.esm-wrap--fa,
+.esm-wrap.esm-wrap--rtl.esm-wrap--fa .esm-modal__dialog,
+body.sitewemi-admin-fa .esm-wrap {
+	font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+.esm-wrap.esm-wrap--rtl.esm-wrap--ar,
+.esm-wrap.esm-wrap--rtl.esm-wrap--ar .esm-modal__dialog,
+body.sitewemi-admin-ar .esm-wrap {
+	font-family: "Cairo", Tahoma, sans-serif;
+}
+
+body.sitewemi-admin-ar .esm-wrap h1,
+body.sitewemi-admin-ar .esm-wrap h2,
+body.sitewemi-admin-ar .esm-wrap h3,
+body.sitewemi-admin-ar .esm-wrap input,
+body.sitewemi-admin-ar .esm-wrap select,
+body.sitewemi-admin-ar .esm-wrap textarea,
+body.sitewemi-admin-ar .esm-wrap button,
+body.sitewemi-admin-ar .esm-wrap .button,
+body.sitewemi-admin-ar .esm-wrap .esm-big-btn,
+body.sitewemi-admin-ar .esm-wrap .esm-tab,
+body.sitewemi-admin-ar .esm-wrap .esm-modal__btn {
+	font-family: "Cairo", Tahoma, sans-serif;
+}
+
+body.sitewemi-admin-fa .esm-wrap h1,
+body.sitewemi-admin-fa .esm-wrap h2,
+body.sitewemi-admin-fa .esm-wrap h3,
+body.sitewemi-admin-fa .esm-wrap input,
+body.sitewemi-admin-fa .esm-wrap select,
+body.sitewemi-admin-fa .esm-wrap textarea,
+body.sitewemi-admin-fa .esm-wrap button,
+body.sitewemi-admin-fa .esm-wrap .button,
+body.sitewemi-admin-fa .esm-wrap .esm-big-btn,
+body.sitewemi-admin-fa .esm-wrap .esm-tab,
+body.sitewemi-admin-fa .esm-wrap .esm-modal__btn {
+	font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+.esm-wrap.esm-wrap--rtl {
+	margin: 12px 2px 0 20px;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-hero {
+	flex-direction: row;
+	direction: rtl;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-hero-main {
+	flex-direction: row;
+	direction: rtl;
+	justify-content: flex-start;
+	flex: 1 1 auto;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-hero-copy {
+	text-align: right;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-badge {
+	align-self: flex-start;
+}
+
+@media (max-width: 600px) {
+	.esm-wrap.esm-wrap--rtl .esm-hero {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.esm-wrap.esm-wrap--rtl .esm-hero-main {
+		align-items: center;
+	}
+
+	.esm-wrap.esm-wrap--rtl .esm-badge {
+		align-self: flex-end;
+	}
+}
+
+.esm-wrap.esm-wrap--rtl .esm-stats {
+	direction: rtl;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-tabs {
+	flex-direction: row;
+	direction: rtl;
+	justify-content: flex-start;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-tab {
+	margin: 0 0 0 4px;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-panel {
+	border-radius: 8px 0 8px 8px;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-panel-inner,
+.esm-wrap.esm-wrap--rtl .esm-doc-grid,
+.esm-wrap.esm-wrap--rtl .esm-drop,
+.esm-wrap.esm-wrap--rtl .esm-progress-text,
+.esm-wrap.esm-wrap--rtl .esm-status,
+.esm-wrap.esm-wrap--rtl .esm-lead,
+.esm-wrap.esm-wrap--rtl .esm-doc-list {
+	text-align: right;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-checkbox-container {
+	flex-direction: row-reverse;
+	justify-content: flex-end;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-checkmark {
+	margin-left: 10px;
+	margin-right: 0;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-actions {
+	text-align: left;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-action-btn {
+	flex-direction: row-reverse;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-modal__header {
+	flex-direction: row;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-modal__actions {
+	flex-direction: row-reverse;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-history th,
+.esm-wrap.esm-wrap--rtl .esm-history td {
+	text-align: right;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-big-btn,
+.esm-wrap.esm-wrap--rtl .esm-tab {
+	text-align: center;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-drop .dashicons {
+	margin-left: 0;
+	margin-right: 0;
+}
+
+.esm-wrap.esm-wrap--rtl .esm-theme-demos {
+	text-align: right;
+}
