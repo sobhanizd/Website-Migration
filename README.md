@@ -20,7 +20,10 @@ Siternet Website Migration is a WordPress plugin that exports a whole site (them
 
 The **Demos** tab moves only parts of a site (media, menus, pages, posts, WooCommerce data, users, or a full theme demo) without replacing everything else. Themes can also ship ready-made demo packs that show up with an **Import** button.
 
-The plugin is published on WordPress.org as [`siternet-website-migration`](https://wordpress.org/plugins/siternet-website-migration/). This repository holds its source code.
+> [!TIP]
+> **Want the always up-to-date version?** Get it from WordPress.org: **https://wordpress.org/plugins/siternet-website-migration/**
+>
+> WordPress.org always has the latest release, and sites that install it from there receive updates automatically. This repository holds the source code.
 
 ## Contents
 
