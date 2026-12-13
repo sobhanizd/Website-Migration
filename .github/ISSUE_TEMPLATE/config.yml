@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/sobhanizd/Website-Migration/security/advisories/new
+    about: Please report security problems privately, not in a public issue.
+  - name: Help using the plugin
+    url: https://wordpress.org/support/plugin/siternet-website-migration/
+    about: Questions about using the plugin on your site are best asked in the WordPress.org support forum.
