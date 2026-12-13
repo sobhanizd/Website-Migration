@@ -1,0 +1,94 @@
+name: Bug report
+description: Something does not work as expected during export, import, restore or demos.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+        **Security problem?** Do not use this form; follow [SECURITY.md](https://github.com/sobhanizd/Website-Migration/blob/main/SECURITY.md).
+        **Before you paste logs**, remove domain names, emails, passwords and API keys.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Export
+        - Import (upload)
+        - Restore from Backups
+        - Demos tab
+        - After a migration (links, redirects, login)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: |
+        1. Exported site A (about 2 GB)
+        2. Imported the .zip on site B
+        3. Import stopped at "Restoring database" with ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message and progress step
+      description: The message shown in the progress box and the step it stopped at. If you can, add lines from `wp-content/debug.log`.
+      render: text
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      placeholder: "1.2.23"
+    validations:
+      required: true
+
+  - type: input
+    id: wp-version
+    attributes:
+      label: WordPress version
+      placeholder: "7.1"
+    validations:
+      required: true
+
+  - type: input
+    id: php-version
+    attributes:
+      label: PHP version
+      placeholder: "8.3"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: server
+    attributes:
+      label: Web server
+      options:
+        - Apache
+        - Nginx
+        - LiteSpeed / OpenLiteSpeed
+        - IIS
+        - Don't know
+        - Other
+
+  - type: input
+    id: hosting
+    attributes:
+      label: Hosting and backup size
+      description: Shared, VPS or managed hosting, and roughly how large the backup .zip is.
+      placeholder: "Shared hosting, about 800 MB"
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed private data (domains, emails, passwords, keys) from everything above.
+          required: true
